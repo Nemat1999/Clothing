@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist E-Commerce Store",
+  "description": "A professional and minimalist e-commerce store featuring high-quality men's clothing, women's clothing, and home decor items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
